@@ -1,6 +1,6 @@
 # Time for macOS
 
-Time is a menu bar app for macOS that helps you manage multiple time zones, track meetings, and coordinate with your global team.
+[Time](https://menubartime.com/) is a menu bar app for macOS that helps you manage multiple time zones, track meetings, and coordinate with your global team.
 
 **This is not an open source project.** You can use this repository to submit bug reports and feature requests.
 
